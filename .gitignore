@@ -1,0 +1,41 @@
+# Local publications, notes and instructions
+/paper/
+/docs/
+/notes/
+/private/
+/output/
+/artifacts/
+/README.local.md
+/.local/
+AGENTS.md
+SKILL.md
+CLAUDE.md
+
+# Credentials and personal exports
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+auth.json
+credentials.json
+secrets.*
+zaikan-*.json
+再看一步-复盘备份-*.json
+再看一步-*.md
+.codex/
+.agents/
+.aws/
+
+# Build and test output
+__pycache__/
+*.py[cod]
+.node_repl/
+node_modules/
+playwright-report/
+test-results/
+*.log
+*.tmp
+.DS_Store

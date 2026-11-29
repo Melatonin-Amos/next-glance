@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f6f5fb">
+  <meta name="description" content="把一条反馈放回当时的情境。核对事实，比较解释，找一个现在能做的动作。">
+  <title>再看一步 · 工作台</title>
+  <link rel="icon" href="assets/artwork/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles/styles.css">
+  <script defer src="src/domain.js"></script>
+  <script defer src="src/principles.js"></script>
+  <script defer src="src/views.js"></script>
+  <script defer src="src/store.js"></script>
+  <script defer src="src/motion.js"></script>
+  <script defer src="src/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="app-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <button class="brand" data-go="workbench" aria-label="再看一步，打开工作台">
+          <img class="brand-mark" src="assets/artwork/mark.svg" width="36" height="36" alt="">
+          <strong>再看一步</strong>
+        </button>
+        <nav class="nav" aria-label="页面">
+          <button data-go="workbench" aria-current="page"><span data-icon="edit"></span>工作台</button>
+          <button data-go="cards"><span data-icon="archive"></span>复盘卡<span class="nav-count" id="nav-count" hidden></span></button>
+          <button data-go="principles"><span data-icon="book"></span>科学机制</button>
+        </nav>
+        <div class="top-actions">
+          <button id="connection" class="connection" data-act="settings" aria-label="查看模型连接设置"><span class="connection-dot"></span><span id="connection-text">本地模式</span></button>
+          <button class="icon-button settings-link" data-act="settings" aria-label="设置与更多" title="设置与更多"><span data-icon="settings"></span></button>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="footer"><span>再看一步</span><span>日常复盘工具</span><button type="button" class="text-button" data-go="principles">研究依据</button></footer>
+  </div>
+  <dialog id="dialog" class="modal" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
+  <input id="import-file" type="file" accept="application/json,.json" hidden>
+  <div id="live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <div id="toast" class="toast" aria-hidden="true" hidden></div>
+  <noscript><p class="noscript">请启用 JavaScript 后记录和保存复盘。</p></noscript>
+</body>
+</html>
